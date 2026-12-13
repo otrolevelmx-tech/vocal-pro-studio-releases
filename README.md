@@ -6,13 +6,13 @@ Desarrollado por **MauCarranza · OtroLevel Records** (Guadalajara, México).
 
 ## Descargar
 
-Ve a **[Releases](https://github.com/otrolevelmx-tech/vocal-pro-studio-releases/releases/latest)** y elige tu versión:
+Elige tu versión (descarga directa):
 
 | Archivo | Sistema |
 |---|---|
-| `VocalProStudio-Plugin-Windows-1.0.0.exe` | Windows (instalador) |
-| `VocalProStudio-VST3-Windows.zip` | Windows (VST3 manual) |
-| `VocalProStudio-Plugin-Mac.zip` | macOS |
+| [VocalProStudio-Plugin-Windows-1.0.0.exe](https://github.com/otrolevelmx-tech/vocal-pro-studio-releases/raw/main/descargas/VocalProStudio-Plugin-Windows-1.0.0.exe) | Windows (instalador) |
+| [VocalProStudio-VST3-Windows.zip](https://github.com/otrolevelmx-tech/vocal-pro-studio-releases/raw/main/descargas/VocalProStudio-VST3-Windows.zip) | Windows (VST3 manual) |
+| [VocalProStudio-Plugin-Mac.zip](https://github.com/otrolevelmx-tech/vocal-pro-studio-releases/raw/main/descargas/VocalProStudio-Plugin-Mac.zip) | macOS |
 
 ## Verificación (SHA-256)
 
