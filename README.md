@@ -14,6 +14,13 @@ Elige tu versión (descarga directa):
 | [VocalProStudio-VST3-Windows.zip](https://github.com/otrolevelmx-tech/vocal-pro-studio-releases/raw/main/descargas/VocalProStudio-VST3-Windows.zip) | Windows (VST3 manual) |
 | [VocalProStudio-Plugin-Mac.zip](https://github.com/otrolevelmx-tech/vocal-pro-studio-releases/raw/main/descargas/VocalProStudio-Plugin-Mac.zip) | macOS |
 
+## ¿Windows muestra "Windows protegió tu PC"?
+
+Es normal en programas nuevos. VocalProStudio es seguro.
+
+1. Da clic en **Más información**.
+2. Da clic en **Ejecutar de todas formas**.
+
 ## Verificación (SHA-256)
 
 ```
